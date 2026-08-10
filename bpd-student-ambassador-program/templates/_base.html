@@ -2,6 +2,7 @@
 {% block head %}
 {{super()}}
 <link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
 {% endblock %}
 {% block header %}
 <header>
@@ -25,8 +26,50 @@
     </nav>
 </div>
 </header>
+{% endblock %}
+{% block footer %}
+ <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        Black Python Devs Ambassadors
+                    </div>
+                    <p>
+                        To cultivate a thriving network of student leaders who strengthen Python communities, promote open-source collaboration, and expand access to technology education across Africa and beyond.
 
-<script> document.addEventListener("DOMContentLoaded", () => {
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://discord.com/invite/XUc3tFqCT3" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="https://www.linkedin.com/company/black-python-devs" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://x.com/blackpythondevs" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/blackpythondevs/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/BlackPythonDevs" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Join</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Cohort</a></li>
+                        <li><a href="#">About BPD</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5>
+                    <ul>
+                        <li><a href="mailto:bpdstudentambassador@blackpythondevs.com "><i class="fa fa-envelope"></i> bpdstudentambassador@blackpythondevs.com </a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Student Ambassadorial Program.
+            </div>
+        </div>
+    </footer>
+    <script> document.addEventListener("DOMContentLoaded", () => {
         const toggleBtn = document.getElementById("menu-toggle");
         const navLinks = document.getElementById("nav-links");
 
@@ -35,11 +78,4 @@
             toggleBtn.classList.toggle("active")
         });
     });</script>
-{% endblock %}
-{% block footer %}
-<footer class="container">
-    <hr />
-    <p><a href="{{SITE_URL}}">{{SITE_URL}}</a></p>
-    <p>Built with <a href="https://github.com/render-engine/render-engine/">Render Engine</a></p>
-</footer>
 {% endblock %}
